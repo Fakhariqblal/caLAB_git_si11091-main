@@ -1,0 +1,20 @@
+0.6
+2018.2
+Jun 14 2018
+20:41:02
+C:/Users/hussa/lab_11/lab_11.sim/sim_1/behav/xsim/glbl.v,1529022455,verilog,,,,glbl,,,,,,,,
+C:/Users/hussa/lab_11/lab_11.srcs/sim_1/imports/sim/PC_Update_tb.v,1794990518,verilog,,,,PC_Update_tb,,,,,,,,
+C:/Users/hussa/lab_11/lab_11.srcs/sources_1/imports/src/ALU.v,1794990518,verilog,,C:/Users/hussa/lab_11/lab_11.srcs/sources_1/imports/src/ALUControl.v,,ALU,,,,,,,,
+C:/Users/hussa/lab_11/lab_11.srcs/sources_1/imports/src/ALUControl.v,1794990517,verilog,,C:/Users/hussa/lab_11/lab_11.srcs/sources_1/imports/src/DataMemory.v,,ALUControl,,,,,,,,
+C:/Users/hussa/lab_11/lab_11.srcs/sources_1/imports/src/DataMemory.v,1794990518,verilog,,C:/Users/hussa/lab_11/lab_11.srcs/sources_1/imports/src/MainControl.v,,DataMemory,,,,,,,,
+C:/Users/hussa/lab_11/lab_11.srcs/sources_1/imports/src/FPGA_Top.v,1794990518,verilog,,,,FPGA_Top,,,,,,,,
+C:/Users/hussa/lab_11/lab_11.srcs/sources_1/imports/src/MainControl.v,1794990518,verilog,,C:/Users/hussa/lab_11/lab_11.srcs/sources_1/imports/src/ProgramCounter.v,,MainControl,,,,,,,,
+C:/Users/hussa/lab_11/lab_11.srcs/sources_1/imports/src/ProgramCounter.v,1794990518,verilog,,C:/Users/hussa/lab_11/lab_11.srcs/sources_1/imports/src/branchAdder.v,,ProgramCounter,,,,,,,,
+C:/Users/hussa/lab_11/lab_11.srcs/sources_1/imports/src/RegisterFile.v,1794990518,verilog,,C:/Users/hussa/lab_11/lab_11.srcs/sources_1/imports/src/TopLevelProcessor.v,,RegisterFile,,,,,,,,
+C:/Users/hussa/lab_11/lab_11.srcs/sources_1/imports/src/TopLevelProcessor.v,1794990518,verilog,,C:/Users/hussa/lab_11/lab_11.srcs/sources_1/imports/src/addressDecoderTop.v,,TopLevelProcessor,,,,,,,,
+C:/Users/hussa/lab_11/lab_11.srcs/sources_1/imports/src/addressDecoderTop.v,1794990518,verilog,,C:/Users/hussa/lab_11/lab_11.srcs/sources_1/imports/src/branchAdder.v,,addressDecoderTop,,,,,,,,
+C:/Users/hussa/lab_11/lab_11.srcs/sources_1/imports/src/branchAdder.v,1794990518,verilog,,C:/Users/hussa/lab_11/lab_11.srcs/sources_1/imports/src/immGen.v,,branchAdder,,,,,,,,
+C:/Users/hussa/lab_11/lab_11.srcs/sources_1/imports/src/immGen.v,1794990517,verilog,,C:/Users/hussa/lab_11/lab_11.srcs/sources_1/imports/src/mux2.v,,immGen,,,,,,,,
+C:/Users/hussa/lab_11/lab_11.srcs/sources_1/imports/src/instructionMemory.v,1794990517,verilog,,C:/Users/hussa/lab_11/lab_11.srcs/sources_1/imports/src/mux2.v,,instructionMemory,,,,,,,,
+C:/Users/hussa/lab_11/lab_11.srcs/sources_1/imports/src/mux2.v,1794990517,verilog,,C:/Users/hussa/lab_11/lab_11.srcs/sources_1/imports/src/pcAdder.v,,mux2,,,,,,,,
+C:/Users/hussa/lab_11/lab_11.srcs/sources_1/imports/src/pcAdder.v,1794990518,verilog,,C:/Users/hussa/lab_11/lab_11.srcs/sim_1/imports/sim/PC_Update_tb.v,,pcAdder,,,,,,,,

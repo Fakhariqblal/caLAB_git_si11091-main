@@ -1,0 +1,7 @@
+Running: xsim.dir/FPGA_Top_behav/xsimk.exe -simmode gui -wdb FPGA_Top_behav.wdb -simrunnum 0 -socket 62129
+Design successfully loaded
+Design Loading Memory Usage: 8716 KB (Peak: 8716 KB)
+Design Loading CPU Usage: 46 ms
+Simulation completed
+Simulation Memory Usage: 9548 KB (Peak: 9548 KB)
+Simulation CPU Usage: 61 ms

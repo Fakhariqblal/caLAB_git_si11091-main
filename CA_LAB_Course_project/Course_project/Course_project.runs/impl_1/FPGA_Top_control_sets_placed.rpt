@@ -1,0 +1,165 @@
+Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+-------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2018.2 (win64) Build 2258646 Thu Jun 14 20:03:12 MDT 2018
+| Date         : Wed Dec  2 13:11:10 2026
+| Host         : Jarvis running 64-bit major release  (build 9200)
+| Command      : report_control_sets -verbose -file FPGA_Top_control_sets_placed.rpt
+| Design       : FPGA_Top
+| Device       : xc7a35t
+-------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Histogram
+3. Flip-Flop Distribution
+4. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Number of unique control sets                            |    95 |
+| Unused register locations in slices containing registers |   382 |
++----------------------------------------------------------+-------+
+
+
+2. Histogram
+------------
+
++--------+--------------+
+| Fanout | Control Sets |
++--------+--------------+
+|      2 |           32 |
+|      4 |            5 |
+|      6 |            4 |
+|      8 |            4 |
+|     10 |            4 |
+|     12 |            4 |
+|    16+ |           42 |
++--------+--------------+
+
+
+3. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |              28 |            7 |
+| No           | No                    | Yes                    |              64 |           19 |
+| No           | Yes                   | No                     |              30 |            4 |
+| Yes          | No                    | No                     |               0 |            0 |
+| Yes          | No                    | Yes                    |            2016 |          508 |
+| Yes          | Yes                   | No                     |               0 |            0 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+4. Detailed Control Set Information
+-----------------------------------
+
++------------------------+--------------------------------+---------------------------+------------------+----------------+
+|      Clock Signal      |          Enable Signal         |      Set/Reset Signal     | Slice Load Count | Bel Load Count |
++------------------------+--------------------------------+---------------------------+------------------+----------------+
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[6][31][0]    | rstSync_reg[1]_rep__6_n_0 |                1 |              2 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[22][31][0]   | rstSync_reg[1]_rep_n_0    |                1 |              2 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[27][31][0]   | rstSync_reg[1]_rep__6_n_0 |                1 |              2 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[13][31][0]   | rstSync_reg[1]_rep__6_n_0 |                1 |              2 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[25][31][0]   | rstSync_reg[1]_rep__6_n_0 |                1 |              2 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[10][31][0]   | rstSync_reg[1]_rep__6_n_0 |                1 |              2 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[28][31][0]   | rstSync_reg[1]_rep__6_n_0 |                1 |              2 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[4][31][0]    | rstSync_reg[1]_rep__6_n_0 |                1 |              2 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[30][31][0]   | rstSync_reg[1]_rep__6_n_0 |                1 |              2 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[12][31][0]   | rstSync_reg[1]_rep__6_n_0 |                1 |              2 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[23][31][0]   | rstSync_reg[1]_rep__6_n_0 |                1 |              2 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[30][31][0]   | rstSync_reg[1]_rep_n_0    |                1 |              2 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[22][31][0]   | rstSync_reg[1]_rep__6_n_0 |                1 |              2 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[26][31][0]   | rstSync_reg[1]_rep__6_n_0 |                1 |              2 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[17][31][0]   | rstSync_reg[1]_rep__6_n_0 |                1 |              2 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/E[0]                  | rstSync_reg[1]_rep_n_0    |                1 |              2 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[15][31][0]   | rstSync_reg[1]_rep__6_n_0 |                1 |              2 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[5][31][0]    | rstSync_reg[1]_rep__6_n_0 |                1 |              2 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[1][31][0]    | rstSync_reg[1]_rep__6_n_0 |                1 |              2 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[20][31][0]   | rstSync_reg[1]_rep__6_n_0 |                1 |              2 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[21][31][0]   | rstSync_reg[1]_rep__6_n_0 |                1 |              2 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[11][31][0]   | rstSync_reg[1]_rep__6_n_0 |                1 |              2 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[19][31][0]   | rstSync_reg[1]_rep__6_n_0 |                1 |              2 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[6][31][0]    | rstSync_reg[1]_rep_n_0    |                1 |              2 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[18][31][0]   | rstSync_reg[1]_rep__6_n_0 |                1 |              2 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[3][31][0]    | rstSync_reg[1]_rep__6_n_0 |                1 |              2 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/E[0]                  | rstSync_reg[1]_rep__6_n_0 |                1 |              2 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[7][31][0]    | rstSync_reg[1]_rep__6_n_0 |                1 |              2 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[31][31]_0[0] | rstSync_reg[1]_rep__6_n_0 |                1 |              2 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[29][31][0]   | rstSync_reg[1]_rep__6_n_0 |                1 |              2 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[9][31][0]    | rstSync_reg[1]_rep__6_n_0 |                1 |              2 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[2][31][0]    | rstSync_reg[1]_rep__6_n_0 |                1 |              2 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[13][31][0]   | rstSync_reg[1]_rep__0_n_0 |                2 |              4 |
+|  clk_IBUF_BUFG         |                                |                           |                2 |              4 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[5][31][0]    | rstSync_reg[1]_rep__0_n_0 |                2 |              4 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[21][31][0]   | rstSync_reg[1]_rep__0_n_0 |                2 |              4 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[29][31][0]   | rstSync_reg[1]_rep__0_n_0 |                2 |              4 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[4][31][0]    | rstSync_reg[1]_rep__1_n_0 |                3 |              6 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[12][31][0]   | rstSync_reg[1]_rep__1_n_0 |                2 |              6 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[20][31][0]   | rstSync_reg[1]_rep__1_n_0 |                3 |              6 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[28][31][0]   | rstSync_reg[1]_rep__1_n_0 |                3 |              6 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[3][31][0]    | rstSync_reg[1]_rep__2_n_0 |                3 |              8 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[19][31][0]   | rstSync_reg[1]_rep__2_n_0 |                3 |              8 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[27][31][0]   | rstSync_reg[1]_rep__2_n_0 |                3 |              8 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[11][31][0]   | rstSync_reg[1]_rep__2_n_0 |                3 |              8 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[10][31][0]   | rstSync_reg[1]_rep__3_n_0 |                2 |             10 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[26][31][0]   | rstSync_reg[1]_rep__3_n_0 |                2 |             10 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[2][31][0]    | rstSync_reg[1]_rep__3_n_0 |                2 |             10 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[18][31][0]   | rstSync_reg[1]_rep__3_n_0 |                2 |             10 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[25][31][0]   | rstSync_reg[1]_rep__4_n_0 |                4 |             12 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[17][31][0]   | rstSync_reg[1]_rep__4_n_0 |                3 |             12 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[9][31][0]    | rstSync_reg[1]_rep__4_n_0 |                5 |             12 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[1][31][0]    | rstSync_reg[1]_rep__4_n_0 |                3 |             12 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[16][31][0]   | rstSync_reg[1]_rep__5_n_0 |                3 |             18 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[8][31][0]    | rstSync_reg[1]_rep__5_n_0 |                5 |             18 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[24][31][0]   | rstSync_reg[1]_rep__5_n_0 |                6 |             20 |
+|  clk_proc_reg_n_0_BUFG |                                |                           |                5 |             24 |
+|  clk_IBUF_BUFG         |                                | clk_proc                  |                4 |             30 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/p_0_in0_out[3]        |                           |                4 |             32 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/leds_reg[15]_2[0]     | rstSync[1]                |                5 |             32 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/p_0_in0_out[0]        |                           |                4 |             32 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/p_0_in0_out[1]        |                           |                4 |             32 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/p_0_in0_out[2]        |                           |                4 |             32 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[24][31][0]   | rstSync_reg[1]_rep__6_n_0 |               10 |             44 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[16][31][0]   | rstSync_reg[1]_rep__6_n_0 |               10 |             46 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[8][31][0]    | rstSync_reg[1]_rep__6_n_0 |               17 |             46 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[17][31][0]   | rstSync_reg[1]_rep__5_n_0 |               11 |             50 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[1][31][0]    | rstSync_reg[1]_rep__5_n_0 |               16 |             50 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[25][31][0]   | rstSync_reg[1]_rep__5_n_0 |               10 |             50 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[9][31][0]    | rstSync_reg[1]_rep__5_n_0 |               19 |             50 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[26][31][0]   | rstSync_reg[1]_rep__4_n_0 |                9 |             52 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[10][31][0]   | rstSync_reg[1]_rep__4_n_0 |               10 |             52 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[2][31][0]    | rstSync_reg[1]_rep__4_n_0 |                9 |             52 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[18][31][0]   | rstSync_reg[1]_rep__4_n_0 |               10 |             52 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[27][31][0]   | rstSync_reg[1]_rep__3_n_0 |               13 |             54 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[3][31][0]    | rstSync_reg[1]_rep__3_n_0 |               14 |             54 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[19][31][0]   | rstSync_reg[1]_rep__3_n_0 |               11 |             54 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[11][31][0]   | rstSync_reg[1]_rep__3_n_0 |               10 |             54 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[20][31][0]   | rstSync_reg[1]_rep__2_n_0 |               12 |             56 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[4][31][0]    | rstSync_reg[1]_rep__2_n_0 |               16 |             56 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[12][31][0]   | rstSync_reg[1]_rep__2_n_0 |               14 |             56 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[28][31][0]   | rstSync_reg[1]_rep__2_n_0 |               14 |             56 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[21][31][0]   | rstSync_reg[1]_rep__1_n_0 |               12 |             58 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[5][31][0]    | rstSync_reg[1]_rep__1_n_0 |               16 |             58 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[13][31][0]   | rstSync_reg[1]_rep__1_n_0 |               14 |             58 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[29][31][0]   | rstSync_reg[1]_rep__1_n_0 |               12 |             58 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[22][31][0]   | rstSync_reg[1]_rep__0_n_0 |               11 |             60 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[30][31][0]   | rstSync_reg[1]_rep__0_n_0 |               16 |             60 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/E[0]                  | rstSync_reg[1]_rep__0_n_0 |                8 |             60 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[6][31][0]    | rstSync_reg[1]_rep__0_n_0 |               17 |             60 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[15][31][0]   | rstSync_reg[1]_rep_n_0    |               14 |             62 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[7][31][0]    | rstSync_reg[1]_rep_n_0    |               19 |             62 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[31][31]_0[0] | rstSync_reg[1]_rep_n_0    |               16 |             62 |
+|  clk_proc_reg_n_0_BUFG | uCPU/uPC/regs_reg[23][31][0]   | rstSync_reg[1]_rep_n_0    |               13 |             62 |
+|  clk_proc_reg_n_0_BUFG |                                | rstSync_reg[1]_rep__6_n_0 |               19 |             64 |
++------------------------+--------------------------------+---------------------------+------------------+----------------+
+
+

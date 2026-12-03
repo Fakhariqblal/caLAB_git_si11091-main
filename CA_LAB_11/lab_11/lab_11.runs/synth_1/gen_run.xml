@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="synth_1" LaunchPart="xc7a35tcpg236-1" LaunchTime="1795022175">
+  <File Type="PA-TCL" Name="FPGA_Top.tcl"/>
+  <File Type="RDS-PROPCONSTRS" Name="FPGA_Top_drc_synth.rpt"/>
+  <File Type="REPORTS-TCL" Name="FPGA_Top_reports.tcl"/>
+  <File Type="RDS-RDS" Name="FPGA_Top.vds"/>
+  <File Type="RDS-UTIL" Name="FPGA_Top_utilization_synth.rpt"/>
+  <File Type="RDS-UTIL-PB" Name="FPGA_Top_utilization_synth.pb"/>
+  <File Type="RDS-DCP" Name="FPGA_Top.dcp"/>
+  <File Type="VDS-TIMINGSUMMARY" Name="FPGA_Top_timing_summary_synth.rpt"/>
+  <File Type="VDS-TIMING-PB" Name="FPGA_Top_timing_summary_synth.pb"/>
+  <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1">
+    <Filter Type="Srcs"/>
+    <File Path="$PSRCDIR/sources_1/imports/src/ALU.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="D:/MY THINGS/Lab11_RISCV_Verilog/Lab11_RISCV/src/ALU.v"/>
+        <Attr Name="ImportTime" Val="1794990518"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/src/ALUControl.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="D:/MY THINGS/Lab11_RISCV_Verilog/Lab11_RISCV/src/ALUControl.v"/>
+        <Attr Name="ImportTime" Val="1794990517"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/src/DataMemory.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="D:/MY THINGS/Lab11_RISCV_Verilog/Lab11_RISCV/src/DataMemory.v"/>
+        <Attr Name="ImportTime" Val="1794990518"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/src/MainControl.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="D:/MY THINGS/Lab11_RISCV_Verilog/Lab11_RISCV/src/MainControl.v"/>
+        <Attr Name="ImportTime" Val="1794990518"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/src/ProgramCounter.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="D:/MY THINGS/Lab11_RISCV_Verilog/Lab11_RISCV/src/ProgramCounter.v"/>
+        <Attr Name="ImportTime" Val="1794990518"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/src/RegisterFile.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="D:/MY THINGS/Lab11_RISCV_Verilog/Lab11_RISCV/src/RegisterFile.v"/>
+        <Attr Name="ImportTime" Val="1794990518"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/src/TopLevelProcessor.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="D:/MY THINGS/Lab11_RISCV_Verilog/Lab11_RISCV/src/TopLevelProcessor.v"/>
+        <Attr Name="ImportTime" Val="1794990518"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/src/addressDecoderTop.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="D:/MY THINGS/Lab11_RISCV_Verilog/Lab11_RISCV/src/addressDecoderTop.v"/>
+        <Attr Name="ImportTime" Val="1794990518"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/src/branchAdder.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="D:/MY THINGS/Lab11_RISCV_Verilog/Lab11_RISCV/src/branchAdder.v"/>
+        <Attr Name="ImportTime" Val="1794990518"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/src/immGen.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="D:/MY THINGS/Lab11_RISCV_Verilog/Lab11_RISCV/src/immGen.v"/>
+        <Attr Name="ImportTime" Val="1794990517"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/src/instructionMemory.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="D:/MY THINGS/Lab11_RISCV_Verilog/Lab11_RISCV/src/instructionMemory.v"/>
+        <Attr Name="ImportTime" Val="1794990517"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/src/mux2.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="D:/MY THINGS/Lab11_RISCV_Verilog/Lab11_RISCV/src/mux2.v"/>
+        <Attr Name="ImportTime" Val="1794990517"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/src/pcAdder.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="D:/MY THINGS/Lab11_RISCV_Verilog/Lab11_RISCV/src/pcAdder.v"/>
+        <Attr Name="ImportTime" Val="1794990518"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/src/FPGA_Top.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="D:/MY THINGS/Lab11_RISCV_Verilog/Lab11_RISCV/src/FPGA_Top.v"/>
+        <Attr Name="ImportTime" Val="1794990518"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/src/program.mem">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="D:/MY THINGS/Lab11_RISCV_Verilog/Lab11_RISCV/src/program.mem"/>
+        <Attr Name="ImportTime" Val="1794990518"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="DesignMode" Val="RTL"/>
+      <Option Name="TopModule" Val="FPGA_Top"/>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1">
+    <Filter Type="Constrs"/>
+    <File Path="$PSRCDIR/constrs_1/imports/constraints/Basys3.xdc">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="D:/MY THINGS/Lab11_RISCV_Verilog/Lab11_RISCV/constraints/Basys3.xdc"/>
+        <Attr Name="ImportTime" Val="1794990518"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="ConstrsType" Val="XDC"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2018">
+      <Desc>Vivado Synthesis Defaults</Desc>
+    </StratHandle>
+    <Step Id="synth_design"/>
+  </Strategy>
+</GenRun>

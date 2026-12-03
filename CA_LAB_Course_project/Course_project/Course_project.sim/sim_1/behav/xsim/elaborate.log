@@ -1,0 +1,44 @@
+Vivado Simulator 2018.2
+Copyright 1986-1999, 2001-2018 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2018.2/bin/unwrapped/win64.o/xelab.exe -wto 63d66bece4d64317bc9ba9fd22fcc6d6 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot Task2a_tb_behav xil_defaultlib.Task2a_tb xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+WARNING: [XSIM 43-4099] "C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/TopLevelProcessor.v" Line 4. Module TopLevelProcessor(MEM_FILE="task2a_sim.mem") doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/BranchControl.v" Line 7. Module BranchControl doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/ProgramCounter.v" Line 2. Module ProgramCounter doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/pcAdder.v" Line 2. Module pcAdder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/instructionMemory.v" Line 3. Module instructionMemory(MEM_FILE="task2a_sim.mem") doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/MainControl.v" Line 2. Module MainControl doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/RegisterFile.v" Line 4. Module RegisterFile doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/immGen.v" Line 7. Module immGen doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/mux2.v" Line 2. Module mux2 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/ALUControl.v" Line 2. Module ALUControl doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/ALU.v" Line 2. Module ALU doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/branchAdder.v" Line 3. Module branchAdder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/mux2.v" Line 2. Module mux2 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/mux2.v" Line 2. Module mux2 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/addressDecoderTop.v" Line 6. Module addressDecoderTop doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/DataMemory.v" Line 3. Module DataMemory doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/mux2.v" Line 2. Module mux2 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/mux2.v" Line 2. Module mux2 doesn't have a timescale but at least one module in design has a timescale.
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.BranchControl
+Compiling module xil_defaultlib.ProgramCounter
+Compiling module xil_defaultlib.pcAdder
+Compiling module xil_defaultlib.instructionMemory(MEM_FILE="task...
+Compiling module xil_defaultlib.MainControl
+Compiling module xil_defaultlib.RegisterFile
+Compiling module xil_defaultlib.immGen
+Compiling module xil_defaultlib.mux2
+Compiling module xil_defaultlib.ALUControl
+Compiling module xil_defaultlib.ALU
+Compiling module xil_defaultlib.branchAdder
+Compiling module xil_defaultlib.DataMemory
+Compiling module xil_defaultlib.addressDecoderTop
+Compiling module xil_defaultlib.TopLevelProcessor(MEM_FILE="task...
+Compiling module xil_defaultlib.Task2a_tb
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot Task2a_tb_behav

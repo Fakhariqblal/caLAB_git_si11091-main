@@ -1,0 +1,604 @@
+#-----------------------------------------------------------
+# Vivado v2018.2 (64-bit)
+# SW Build 2258646 on Thu Jun 14 20:03:12 MDT 2018
+# IP Build 2256618 on Thu Jun 14 22:10:49 MDT 2018
+# Start of session at: Wed Dec  2 21:04:55 2026
+# Process ID: 12576
+# Current directory: C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent17336 C:\Users\hussa\OneDrive - Habib University\Third Semester\CA\Course_project\Course_project\Course_project.xpr
+# Log file: C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/vivado.log
+# Journal file: C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project {C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.xpr}
+INFO: [ProjectBase 1-489] The host OS only allows 260 characters in a normal path. The project is stored in a path with more than 80 characters. If you experience issues with IP, Block Designs, or files not being found, please consider moving the project to a location with a shorter path. Alternately consider using the OS subst command to map part of the path to a drive letter.
+Current project path is 'C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project'
+INFO: [Project 1-313] Project file moved from 'C:/Users/hussa/Assignment3_Pipelined_RISCV/Course_project' since last save.
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2018.2/data/ip'.
+open_project: Time (s): cpu = 00:00:17 ; elapsed = 00:00:11 . Memory (MB): peak = 809.289 ; gain = 116.508
+update_compile_order -fileset sources_1
+launch_simulation
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'FPGA_Top' in fileset 'sim_1'...
+INFO: [SIM-utils-43] Exported 'C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.sim/sim_1/behav/xsim/instr_test.mem'
+INFO: [SIM-utils-43] Exported 'C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.sim/sim_1/behav/xsim/task1_sim.mem'
+INFO: [SIM-utils-43] Exported 'C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.sim/sim_1/behav/xsim/task1.mem'
+INFO: [SIM-utils-43] Exported 'C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.sim/sim_1/behav/xsim/task2a.mem'
+INFO: [SIM-utils-43] Exported 'C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.sim/sim_1/behav/xsim/task2a_sim.mem'
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj FPGA_Top_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/ALU.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ALU
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/ALUControl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ALUControl
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/BranchControl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module BranchControl
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/DataMemory.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module DataMemory
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/MainControl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module MainControl
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/ProgramCounter.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ProgramCounter
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/RegisterFile.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module RegisterFile
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/TopLevelProcessor.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module TopLevelProcessor
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/addressDecoderTop.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module addressDecoderTop
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/branchAdder.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module branchAdder
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/immGen.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module immGen
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/instructionMemory.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module instructionMemory
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/mux2.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mux2
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/pcAdder.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module pcAdder
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/FPGA_Top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module FPGA_Top
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl
+INFO: [USF-XSim-69] 'compile' step finished in '3' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.sim/sim_1/behav/xsim'
+Vivado Simulator 2018.2
+Copyright 1986-1999, 2001-2018 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2018.2/bin/unwrapped/win64.o/xelab.exe -wto 63d66bece4d64317bc9ba9fd22fcc6d6 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot FPGA_Top_behav xil_defaultlib.FPGA_Top xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+WARNING: [XSIM 43-4100] "C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.sim/sim_1/behav/xsim/glbl.v" Line 6. Module glbl has a timescale but at least one module in design doesn't have timescale.
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.BranchControl
+Compiling module xil_defaultlib.ProgramCounter
+Compiling module xil_defaultlib.pcAdder
+Compiling module xil_defaultlib.instructionMemory(MEM_FILE="task...
+Compiling module xil_defaultlib.MainControl
+Compiling module xil_defaultlib.RegisterFile
+Compiling module xil_defaultlib.immGen
+Compiling module xil_defaultlib.mux2
+Compiling module xil_defaultlib.ALUControl
+Compiling module xil_defaultlib.ALU
+Compiling module xil_defaultlib.branchAdder
+Compiling module xil_defaultlib.DataMemory
+Compiling module xil_defaultlib.addressDecoderTop
+Compiling module xil_defaultlib.TopLevelProcessor(MEM_FILE="task...
+Compiling module xil_defaultlib.FPGA_Top
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot FPGA_Top_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '4' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "FPGA_Top_behav -key {Behavioral:sim_1:Functional:FPGA_Top} -tclbatch {FPGA_Top.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2018.2
+Time resolution is 1 ps
+source FPGA_Top.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+xsim: Time (s): cpu = 00:00:08 ; elapsed = 00:00:06 . Memory (MB): peak = 847.273 ; gain = 0.000
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'FPGA_Top_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:12 ; elapsed = 00:00:15 . Memory (MB): peak = 847.273 ; gain = 0.000
+set_property top Project_tb [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+update_compile_order -fileset sim_1
+launch_simulation
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'Project_tb' in fileset 'sim_1'...
+INFO: [SIM-utils-43] Exported 'C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.sim/sim_1/behav/xsim/instr_test.mem'
+INFO: [SIM-utils-43] Exported 'C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.sim/sim_1/behav/xsim/task1_sim.mem'
+INFO: [SIM-utils-43] Exported 'C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.sim/sim_1/behav/xsim/task1.mem'
+INFO: [SIM-utils-43] Exported 'C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.sim/sim_1/behav/xsim/task2a.mem'
+INFO: [SIM-utils-43] Exported 'C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.sim/sim_1/behav/xsim/task2a_sim.mem'
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj Project_tb_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sim_1/imports/sim/Project_tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Project_tb
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.sim/sim_1/behav/xsim'
+Vivado Simulator 2018.2
+Copyright 1986-1999, 2001-2018 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2018.2/bin/unwrapped/win64.o/xelab.exe -wto 63d66bece4d64317bc9ba9fd22fcc6d6 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot Project_tb_behav xil_defaultlib.Project_tb xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+WARNING: [XSIM 43-4099] "C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/TopLevelProcessor.v" Line 4. Module TopLevelProcessor(MEM_FILE="instr_test.mem") doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/BranchControl.v" Line 7. Module BranchControl doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/ProgramCounter.v" Line 2. Module ProgramCounter doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/pcAdder.v" Line 2. Module pcAdder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/instructionMemory.v" Line 3. Module instructionMemory(MEM_FILE="instr_test.mem") doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/MainControl.v" Line 2. Module MainControl doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/RegisterFile.v" Line 4. Module RegisterFile doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/immGen.v" Line 7. Module immGen doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/mux2.v" Line 2. Module mux2 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/ALUControl.v" Line 2. Module ALUControl doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/ALU.v" Line 2. Module ALU doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/branchAdder.v" Line 3. Module branchAdder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/mux2.v" Line 2. Module mux2 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/mux2.v" Line 2. Module mux2 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/addressDecoderTop.v" Line 6. Module addressDecoderTop doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/DataMemory.v" Line 3. Module DataMemory doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/mux2.v" Line 2. Module mux2 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/mux2.v" Line 2. Module mux2 doesn't have a timescale but at least one module in design has a timescale.
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.BranchControl
+Compiling module xil_defaultlib.ProgramCounter
+Compiling module xil_defaultlib.pcAdder
+Compiling module xil_defaultlib.instructionMemory(MEM_FILE="inst...
+Compiling module xil_defaultlib.MainControl
+Compiling module xil_defaultlib.RegisterFile
+Compiling module xil_defaultlib.immGen
+Compiling module xil_defaultlib.mux2
+Compiling module xil_defaultlib.ALUControl
+Compiling module xil_defaultlib.ALU
+Compiling module xil_defaultlib.branchAdder
+Compiling module xil_defaultlib.DataMemory
+Compiling module xil_defaultlib.addressDecoderTop
+Compiling module xil_defaultlib.TopLevelProcessor(MEM_FILE="inst...
+Compiling module xil_defaultlib.Project_tb
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot Project_tb_behav
+ERROR: [Common 17-165] Too many positional options when parsing '-notrace', please type 'webtalk -help' for usage info.
+
+run_program: Time (s): cpu = 00:00:01 ; elapsed = 00:00:06 . Memory (MB): peak = 869.766 ; gain = 0.000
+INFO: [USF-XSim-69] 'elaborate' step finished in '6' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "Project_tb_behav -key {Behavioral:sim_1:Functional:Project_tb} -tclbatch {Project_tb.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2018.2
+Time resolution is 1 ps
+source Project_tb.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+t=25000 PC=00000000 instr=00c00293 ALUCtrl=0010 ALU=0000000c PCSrc=0 WB=0000000c
+t=35000 PC=00000004 instr=ffd00313 ALUCtrl=0010 ALU=fffffffd PCSrc=0 WB=fffffffd
+t=45000 PC=00000008 instr=006283b3 ALUCtrl=0010 ALU=00000009 PCSrc=0 WB=00000009
+t=55000 PC=0000000c instr=40628433 ALUCtrl=0110 ALU=0000000f PCSrc=0 WB=0000000f
+t=65000 PC=00000010 instr=0062f4b3 ALUCtrl=0000 ALU=0000000c PCSrc=0 WB=0000000c
+t=75000 PC=00000014 instr=0062e533 ALUCtrl=0001 ALU=fffffffd PCSrc=0 WB=fffffffd
+t=85000 PC=00000018 instr=0062c5b3 ALUCtrl=0100 ALU=fffffff1 PCSrc=0 WB=fffffff1
+t=95000 PC=0000001c instr=00200613 ALUCtrl=0010 ALU=00000002 PCSrc=0 WB=00000002
+t=105000 PC=00000020 instr=00c296b3 ALUCtrl=1000 ALU=00000030 PCSrc=0 WB=00000030
+t=115000 PC=00000024 instr=00c35733 ALUCtrl=1001 ALU=3fffffff PCSrc=0 WB=3fffffff
+t=125000 PC=00000028 instr=00602023 ALUCtrl=0010 ALU=00000000 PCSrc=0 WB=00000000
+t=135000 PC=0000002c instr=00002783 ALUCtrl=0010 ALU=00000000 PCSrc=0 WB=fffffffd
+t=145000 PC=00000030 instr=005002a3 ALUCtrl=0010 ALU=00000005 PCSrc=0 WB=00000005
+t=155000 PC=00000034 instr=00500803 ALUCtrl=0010 ALU=00000005 PCSrc=0 WB=0000000c
+t=165000 PC=00000038 instr=00000883 ALUCtrl=0010 ALU=00000000 PCSrc=0 WB=fffffffd
+t=175000 PC=0000003c instr=00501323 ALUCtrl=0010 ALU=00000006 PCSrc=0 WB=00000006
+t=185000 PC=00000040 instr=00201903 ALUCtrl=0010 ALU=00000002 PCSrc=0 WB=ffffffff
+t=195000 PC=00000044 instr=00402983 ALUCtrl=0010 ALU=00000004 PCSrc=0 WB=000c0c00
+t=205000 PC=00000048 instr=00728463 ALUCtrl=0110 ALU=00000003 PCSrc=0 WB=00000003
+t=215000 PC=0000004c instr=00100a13 ALUCtrl=0010 ALU=00000001 PCSrc=0 WB=00000001
+t=225000 PC=00000050 instr=00729463 ALUCtrl=0110 ALU=00000003 PCSrc=1 WB=00000003
+t=235000 PC=00000058 instr=074000ef ALUCtrl=0010 ALU=00000001 PCSrc=1 WB=0000005c
+t=245000 PC=000000cc instr=ffc10113 ALUCtrl=0010 ALU=000001fc PCSrc=0 WB=000001fc
+t=255000 PC=000000d0 instr=00112023 ALUCtrl=0010 ALU=000001fc PCSrc=0 WB=000001fc
+t=265000 PC=000000d4 instr=02a00a93 ALUCtrl=0010 ALU=0000002a PCSrc=0 WB=0000002a
+t=275000 PC=000000d8 instr=00012c83 ALUCtrl=0010 ALU=000001fc PCSrc=0 WB=0000005c
+t=285000 PC=000000dc instr=00410113 ALUCtrl=0010 ALU=00000200 PCSrc=0 WB=00000200
+t=295000 PC=000000e0 instr=000c8067 ALUCtrl=0010 ALU=0000005c PCSrc=0 WB=000000e4
+t=305000 PC=0000005c instr=00700b13 ALUCtrl=0010 ALU=00000007 PCSrc=0 WB=00000007
+t=315000 PC=00000060 instr=30002b83 ALUCtrl=0010 ALU=00000300 PCSrc=0 WB=0000a5c3
+t=325000 PC=00000064 instr=21702023 ALUCtrl=0010 ALU=00000200 PCSrc=0 WB=00000200
+t=335000 PC=00000068 instr=30402c03 ALUCtrl=0010 ALU=00000304 PCSrc=0 WB=00000001
+t=345000 PC=0000006c instr=12345d37 ALUCtrl=1010 ALU=12345000 PCSrc=0 WB=12345000
+t=355000 PC=00000070 instr=fffffdb7 ALUCtrl=1010 ALU=fffff000 PCSrc=0 WB=fffff000
+t=365000 PC=00000074 instr=7ffd8d93 ALUCtrl=0010 ALU=fffff7ff PCSrc=0 WB=fffff7ff
+t=375000 PC=00000078 instr=00000e13 ALUCtrl=0010 ALU=00000000 PCSrc=0 WB=00000000
+t=385000 PC=0000007c instr=ffb00e93 ALUCtrl=0010 ALU=fffffffb PCSrc=0 WB=fffffffb
+t=395000 PC=00000080 instr=00300f13 ALUCtrl=0010 ALU=00000003 PCSrc=0 WB=00000003
+t=405000 PC=00000084 instr=01eec463 ALUCtrl=0111 ALU=00000001 PCSrc=1 WB=00000001
+t=415000 PC=0000008c instr=01df4463 ALUCtrl=0111 ALU=00000000 PCSrc=0 WB=00000000
+t=425000 PC=00000090 instr=002e0e13 ALUCtrl=0010 ALU=00000002 PCSrc=0 WB=00000002
+t=435000 PC=00000094 instr=01df5463 ALUCtrl=0111 ALU=00000000 PCSrc=1 WB=00000000
+t=445000 PC=0000009c instr=01eed463 ALUCtrl=0111 ALU=00000001 PCSrc=0 WB=00000001
+t=455000 PC=000000a0 instr=008e0e13 ALUCtrl=0010 ALU=0000000a PCSrc=0 WB=0000000a
+t=465000 PC=000000a4 instr=01ef5463 ALUCtrl=0111 ALU=00000000 PCSrc=1 WB=00000000
+t=475000 PC=000000ac instr=01ef4463 ALUCtrl=0111 ALU=00000000 PCSrc=0 WB=00000000
+t=485000 PC=000000b0 instr=020e0e13 ALUCtrl=0010 ALU=0000002a PCSrc=0 WB=0000002a
+t=495000 PC=000000b4 instr=00000f93 ALUCtrl=0010 ALU=00000000 PCSrc=0 WB=00000000
+t=505000 PC=000000b8 instr=00500193 ALUCtrl=0010 ALU=00000005 PCSrc=0 WB=00000005
+t=515000 PC=000000bc instr=001f8f93 ALUCtrl=0010 ALU=00000001 PCSrc=0 WB=00000001
+t=525000 PC=000000c0 instr=fe3fcee3 ALUCtrl=0111 ALU=00000001 PCSrc=1 WB=00000001
+t=535000 PC=000000bc instr=001f8f93 ALUCtrl=0010 ALU=00000002 PCSrc=0 WB=00000002
+t=545000 PC=000000c0 instr=fe3fcee3 ALUCtrl=0111 ALU=00000001 PCSrc=1 WB=00000001
+t=555000 PC=000000bc instr=001f8f93 ALUCtrl=0010 ALU=00000003 PCSrc=0 WB=00000003
+t=565000 PC=000000c0 instr=fe3fcee3 ALUCtrl=0111 ALU=00000001 PCSrc=1 WB=00000001
+t=575000 PC=000000bc instr=001f8f93 ALUCtrl=0010 ALU=00000004 PCSrc=0 WB=00000004
+t=585000 PC=000000c0 instr=fe3fcee3 ALUCtrl=0111 ALU=00000001 PCSrc=1 WB=00000001
+t=595000 PC=000000bc instr=001f8f93 ALUCtrl=0010 ALU=00000005 PCSrc=0 WB=00000005
+t=605000 PC=000000c0 instr=fe3fcee3 ALUCtrl=0111 ALU=00000000 PCSrc=0 WB=00000000
+t=615000 PC=000000c4 instr=21c02023 ALUCtrl=0010 ALU=00000200 PCSrc=0 WB=00000200
+t=625000 PC=000000c8 instr=00000063 ALUCtrl=0110 ALU=00000000 PCSrc=1 WB=00000000
+t=635000 PC=000000c8 instr=00000063 ALUCtrl=0110 ALU=00000000 PCSrc=1 WB=00000000
+t=645000 PC=000000c8 instr=00000063 ALUCtrl=0110 ALU=00000000 PCSrc=1 WB=00000000
+t=655000 PC=000000c8 instr=00000063 ALUCtrl=0110 ALU=00000000 PCSrc=1 WB=00000000
+t=665000 PC=000000c8 instr=00000063 ALUCtrl=0110 ALU=00000000 PCSrc=1 WB=00000000
+t=675000 PC=000000c8 instr=00000063 ALUCtrl=0110 ALU=00000000 PCSrc=1 WB=00000000
+t=685000 PC=000000c8 instr=00000063 ALUCtrl=0110 ALU=00000000 PCSrc=1 WB=00000000
+t=695000 PC=000000c8 instr=00000063 ALUCtrl=0110 ALU=00000000 PCSrc=1 WB=00000000
+t=705000 PC=000000c8 instr=00000063 ALUCtrl=0110 ALU=00000000 PCSrc=1 WB=00000000
+t=715000 PC=000000c8 instr=00000063 ALUCtrl=0110 ALU=00000000 PCSrc=1 WB=00000000
+t=725000 PC=000000c8 instr=00000063 ALUCtrl=0110 ALU=00000000 PCSrc=1 WB=00000000
+t=735000 PC=000000c8 instr=00000063 ALUCtrl=0110 ALU=00000000 PCSrc=1 WB=00000000
+t=745000 PC=000000c8 instr=00000063 ALUCtrl=0110 ALU=00000000 PCSrc=1 WB=00000000
+t=755000 PC=000000c8 instr=00000063 ALUCtrl=0110 ALU=00000000 PCSrc=1 WB=00000000
+t=765000 PC=000000c8 instr=00000063 ALUCtrl=0110 ALU=00000000 PCSrc=1 WB=00000000
+t=775000 PC=000000c8 instr=00000063 ALUCtrl=0110 ALU=00000000 PCSrc=1 WB=00000000
+t=785000 PC=000000c8 instr=00000063 ALUCtrl=0110 ALU=00000000 PCSrc=1 WB=00000000
+t=795000 PC=000000c8 instr=00000063 ALUCtrl=0110 ALU=00000000 PCSrc=1 WB=00000000
+t=805000 PC=000000c8 instr=00000063 ALUCtrl=0110 ALU=00000000 PCSrc=1 WB=00000000
+t=815000 PC=000000c8 instr=00000063 ALUCtrl=0110 ALU=00000000 PCSrc=1 WB=00000000
+t=825000 PC=000000c8 instr=00000063 ALUCtrl=0110 ALU=00000000 PCSrc=1 WB=00000000
+PASS  x1 = 0000005c
+PASS  x3 = 00000005
+PASS  x5 = 0000000c
+PASS  x6 = fffffffd
+PASS  x7 = 00000009
+PASS  x8 = 0000000f
+PASS  x9 = 0000000c
+PASS  x10 = fffffffd
+PASS  x11 = fffffff1
+PASS  x12 = 00000002
+PASS  x13 = 00000030
+PASS  x14 = 3fffffff
+PASS  x15 = fffffffd
+PASS  x16 = 0000000c
+PASS  x17 = fffffffd
+PASS  x18 = ffffffff
+PASS  x19 = 000c0c00
+PASS  x20 = 00000001
+PASS  x21 = 0000002a
+PASS  x22 = 00000007
+PASS  x23 = 0000a5c3
+PASS  x24 = 00000001
+PASS  x25 = 0000005c
+PASS  x26 = 12345000
+PASS  x27 = fffff7ff
+PASS  x28 = 0000002a
+PASS  x29 = fffffffb
+PASS  x30 = 00000003
+PASS  x31 = 00000005
+PASS  LEDs = 002a
+PASS  final PC = 000000C8 (halt loop)
+x26 lui      : 12345000
+x28 blt/bge  : 42 (42 = all six branch cases correct)
+x31 blt loop : 5
+==== ALL INSTRUCTION TESTS PASSED ====
+$finish called at time : 832 ns : File "C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sim_1/imports/sim/Project_tb.v" Line 74
+xsim: Time (s): cpu = 00:00:05 ; elapsed = 00:00:13 . Memory (MB): peak = 875.074 ; gain = 5.309
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'Project_tb_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:06 ; elapsed = 00:00:21 . Memory (MB): peak = 875.074 ; gain = 5.309
+set_property top Task2a_tb [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+update_compile_order -fileset sim_1
+launch_simulation
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'Task2a_tb' in fileset 'sim_1'...
+INFO: [SIM-utils-43] Exported 'C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.sim/sim_1/behav/xsim/instr_test.mem'
+INFO: [SIM-utils-43] Exported 'C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.sim/sim_1/behav/xsim/task1_sim.mem'
+INFO: [SIM-utils-43] Exported 'C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.sim/sim_1/behav/xsim/task1.mem'
+INFO: [SIM-utils-43] Exported 'C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.sim/sim_1/behav/xsim/task2a.mem'
+INFO: [SIM-utils-43] Exported 'C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.sim/sim_1/behav/xsim/task2a_sim.mem'
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj Task2a_tb_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sim_1/imports/sim/Task2a_tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Task2a_tb
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.sim/sim_1/behav/xsim'
+Vivado Simulator 2018.2
+Copyright 1986-1999, 2001-2018 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2018.2/bin/unwrapped/win64.o/xelab.exe -wto 63d66bece4d64317bc9ba9fd22fcc6d6 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot Task2a_tb_behav xil_defaultlib.Task2a_tb xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+WARNING: [XSIM 43-4099] "C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/TopLevelProcessor.v" Line 4. Module TopLevelProcessor(MEM_FILE="task2a_sim.mem") doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/BranchControl.v" Line 7. Module BranchControl doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/ProgramCounter.v" Line 2. Module ProgramCounter doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/pcAdder.v" Line 2. Module pcAdder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/instructionMemory.v" Line 3. Module instructionMemory(MEM_FILE="task2a_sim.mem") doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/MainControl.v" Line 2. Module MainControl doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/RegisterFile.v" Line 4. Module RegisterFile doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/immGen.v" Line 7. Module immGen doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/mux2.v" Line 2. Module mux2 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/ALUControl.v" Line 2. Module ALUControl doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/ALU.v" Line 2. Module ALU doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/branchAdder.v" Line 3. Module branchAdder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/mux2.v" Line 2. Module mux2 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/mux2.v" Line 2. Module mux2 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/addressDecoderTop.v" Line 6. Module addressDecoderTop doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/DataMemory.v" Line 3. Module DataMemory doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/mux2.v" Line 2. Module mux2 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/mux2.v" Line 2. Module mux2 doesn't have a timescale but at least one module in design has a timescale.
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.BranchControl
+Compiling module xil_defaultlib.ProgramCounter
+Compiling module xil_defaultlib.pcAdder
+Compiling module xil_defaultlib.instructionMemory(MEM_FILE="task...
+Compiling module xil_defaultlib.MainControl
+Compiling module xil_defaultlib.RegisterFile
+Compiling module xil_defaultlib.immGen
+Compiling module xil_defaultlib.mux2
+Compiling module xil_defaultlib.ALUControl
+Compiling module xil_defaultlib.ALU
+Compiling module xil_defaultlib.branchAdder
+Compiling module xil_defaultlib.DataMemory
+Compiling module xil_defaultlib.addressDecoderTop
+Compiling module xil_defaultlib.TopLevelProcessor(MEM_FILE="task...
+Compiling module xil_defaultlib.Task2a_tb
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot Task2a_tb_behav
+ERROR: [Common 17-165] Too many positional options when parsing '-notrace', please type 'webtalk -help' for usage info.
+
+run_program: Time (s): cpu = 00:00:01 ; elapsed = 00:00:06 . Memory (MB): peak = 881.191 ; gain = 0.000
+INFO: [USF-XSim-69] 'elaborate' step finished in '6' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "Task2a_tb_behav -key {Behavioral:sim_1:Functional:Task2a_tb} -tclbatch {Task2a_tb.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2018.2
+Time resolution is 1 ps
+source Task2a_tb.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+      phase 1  cycle    15  LEDs <= 0000 (0)
+      phase 1  cycle    34  LEDs <= 0001 (1)
+      phase 1  cycle    74  LEDs <= 0001 (1)
+xsim: Time (s): cpu = 00:00:04 ; elapsed = 00:00:10 . Memory (MB): peak = 902.938 ; gain = 21.746
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'Task2a_tb_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:05 ; elapsed = 00:00:19 . Memory (MB): peak = 902.938 ; gain = 21.746
+open_run synth_1 -name synth_1
+Design is defaulting to impl run constrset: constrs_1
+Design is defaulting to synth run part: xc7a35tcpg236-1
+INFO: [Netlist 29-17] Analyzing 457 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2018.2
+INFO: [Device 21-403] Loading part xc7a35tcpg236-1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Parsing XDC File [C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/constrs_1/imports/constraints/Basys3.xdc]
+Finished Parsing XDC File [C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/constrs_1/imports/constraints/Basys3.xdc]
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 32 instances were transformed.
+  RAM128X1S => RAM128X1S (MUXF7, RAMS64E, RAMS64E): 32 instances
+
+open_run: Time (s): cpu = 00:00:24 ; elapsed = 00:00:18 . Memory (MB): peak = 1314.438 ; gain = 396.762
+open_run impl_1
+INFO: [Netlist 29-17] Analyzing 457 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2018.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Project 1-853] Binary constraint restore complete.
+Reading XDEF placement.
+Reading placer database...
+Reading XDEF routing.
+Read XDEF File: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.614 . Memory (MB): peak = 1928.430 ; gain = 0.000
+Restored from archive | CPU: 0.000000 secs | Memory: 0.000000 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.615 . Memory (MB): peak = 1928.430 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 32 instances were transformed.
+  RAM128X1S => RAM128X1S (MUXF7, RAMS64E, RAMS64E): 32 instances
+
+open_run: Time (s): cpu = 00:00:10 ; elapsed = 00:00:05 . Memory (MB): peak = 1982.633 ; gain = 215.359
+report_timing_summary -delay_type min_max -report_unconstrained -check_timing_verbose -max_paths 10 -input_pins -routable_nets -name timing_1
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -1, Delay Type: min_max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs
+close_design
+synth_design -rtl -name rtl_1
+Command: synth_design -rtl -name rtl_1
+Starting synth_design
+Using part: xc7a35tcpg236-1
+Top: FPGA_Top
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 2084.809 ; gain = 0.000
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'FPGA_Top' [C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/FPGA_Top.v:3]
+	Parameter CLK_DIV bound to: 50 - type: integer 
+	Parameter MEM_FILE bound to: task2a.mem - type: string 
+INFO: [Synth 8-6157] synthesizing module 'TopLevelProcessor' [C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/TopLevelProcessor.v:4]
+	Parameter MEM_FILE bound to: task2a.mem - type: string 
+INFO: [Synth 8-6157] synthesizing module 'BranchControl' [C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/BranchControl.v:7]
+INFO: [Synth 8-6155] done synthesizing module 'BranchControl' (1#1) [C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/BranchControl.v:7]
+INFO: [Synth 8-6157] synthesizing module 'ProgramCounter' [C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/ProgramCounter.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'ProgramCounter' (2#1) [C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/ProgramCounter.v:2]
+INFO: [Synth 8-6157] synthesizing module 'pcAdder' [C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/pcAdder.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'pcAdder' (3#1) [C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/pcAdder.v:2]
+INFO: [Synth 8-6157] synthesizing module 'instructionMemory' [C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/instructionMemory.v:3]
+	Parameter OPERAND_LENGTH bound to: 31 - type: integer 
+	Parameter MEM_FILE bound to: task2a.mem - type: string 
+INFO: [Synth 8-3876] $readmem data file 'task2a.mem' is read successfully [C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/instructionMemory.v:16]
+INFO: [Synth 8-6155] done synthesizing module 'instructionMemory' (4#1) [C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/instructionMemory.v:3]
+INFO: [Synth 8-6157] synthesizing module 'MainControl' [C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/MainControl.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'MainControl' (5#1) [C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/MainControl.v:2]
+INFO: [Synth 8-6157] synthesizing module 'RegisterFile' [C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/RegisterFile.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'RegisterFile' (6#1) [C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/RegisterFile.v:4]
+INFO: [Synth 8-6157] synthesizing module 'immGen' [C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/immGen.v:7]
+INFO: [Synth 8-6155] done synthesizing module 'immGen' (7#1) [C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/immGen.v:7]
+INFO: [Synth 8-6157] synthesizing module 'mux2' [C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/mux2.v:2]
+	Parameter WIDTH bound to: 32 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'mux2' (8#1) [C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/mux2.v:2]
+INFO: [Synth 8-6157] synthesizing module 'ALUControl' [C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/ALUControl.v:2]
+INFO: [Synth 8-226] default block is never used [C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/ALUControl.v:9]
+INFO: [Synth 8-6155] done synthesizing module 'ALUControl' (9#1) [C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/ALUControl.v:2]
+INFO: [Synth 8-6157] synthesizing module 'ALU' [C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/ALU.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'ALU' (10#1) [C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/ALU.v:2]
+INFO: [Synth 8-6157] synthesizing module 'branchAdder' [C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/branchAdder.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'branchAdder' (11#1) [C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/branchAdder.v:3]
+INFO: [Synth 8-6157] synthesizing module 'addressDecoderTop' [C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/addressDecoderTop.v:6]
+INFO: [Synth 8-6157] synthesizing module 'DataMemory' [C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/DataMemory.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'DataMemory' (12#1) [C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/DataMemory.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'addressDecoderTop' (13#1) [C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/addressDecoderTop.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'TopLevelProcessor' (14#1) [C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/TopLevelProcessor.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'FPGA_Top' (15#1) [C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/sources_1/imports/src/FPGA_Top.v:3]
+WARNING: [Synth 8-3331] design addressDecoderTop has unconnected port address[31]
+WARNING: [Synth 8-3331] design addressDecoderTop has unconnected port address[30]
+WARNING: [Synth 8-3331] design addressDecoderTop has unconnected port address[29]
+WARNING: [Synth 8-3331] design addressDecoderTop has unconnected port address[28]
+WARNING: [Synth 8-3331] design addressDecoderTop has unconnected port address[27]
+WARNING: [Synth 8-3331] design addressDecoderTop has unconnected port address[26]
+WARNING: [Synth 8-3331] design addressDecoderTop has unconnected port address[25]
+WARNING: [Synth 8-3331] design addressDecoderTop has unconnected port address[24]
+WARNING: [Synth 8-3331] design addressDecoderTop has unconnected port address[23]
+WARNING: [Synth 8-3331] design addressDecoderTop has unconnected port address[22]
+WARNING: [Synth 8-3331] design addressDecoderTop has unconnected port address[21]
+WARNING: [Synth 8-3331] design addressDecoderTop has unconnected port address[20]
+WARNING: [Synth 8-3331] design addressDecoderTop has unconnected port address[19]
+WARNING: [Synth 8-3331] design addressDecoderTop has unconnected port address[18]
+WARNING: [Synth 8-3331] design addressDecoderTop has unconnected port address[17]
+WARNING: [Synth 8-3331] design addressDecoderTop has unconnected port address[16]
+WARNING: [Synth 8-3331] design addressDecoderTop has unconnected port address[15]
+WARNING: [Synth 8-3331] design addressDecoderTop has unconnected port address[14]
+WARNING: [Synth 8-3331] design addressDecoderTop has unconnected port address[13]
+WARNING: [Synth 8-3331] design addressDecoderTop has unconnected port address[12]
+WARNING: [Synth 8-3331] design addressDecoderTop has unconnected port address[11]
+WARNING: [Synth 8-3331] design addressDecoderTop has unconnected port address[10]
+WARNING: [Synth 8-3331] design instructionMemory has unconnected port instAddress[31]
+WARNING: [Synth 8-3331] design instructionMemory has unconnected port instAddress[30]
+WARNING: [Synth 8-3331] design instructionMemory has unconnected port instAddress[29]
+WARNING: [Synth 8-3331] design instructionMemory has unconnected port instAddress[28]
+WARNING: [Synth 8-3331] design instructionMemory has unconnected port instAddress[27]
+WARNING: [Synth 8-3331] design instructionMemory has unconnected port instAddress[26]
+WARNING: [Synth 8-3331] design instructionMemory has unconnected port instAddress[25]
+WARNING: [Synth 8-3331] design instructionMemory has unconnected port instAddress[24]
+WARNING: [Synth 8-3331] design instructionMemory has unconnected port instAddress[23]
+WARNING: [Synth 8-3331] design instructionMemory has unconnected port instAddress[22]
+WARNING: [Synth 8-3331] design instructionMemory has unconnected port instAddress[21]
+WARNING: [Synth 8-3331] design instructionMemory has unconnected port instAddress[20]
+WARNING: [Synth 8-3331] design instructionMemory has unconnected port instAddress[19]
+WARNING: [Synth 8-3331] design instructionMemory has unconnected port instAddress[18]
+WARNING: [Synth 8-3331] design instructionMemory has unconnected port instAddress[17]
+WARNING: [Synth 8-3331] design instructionMemory has unconnected port instAddress[16]
+WARNING: [Synth 8-3331] design instructionMemory has unconnected port instAddress[15]
+WARNING: [Synth 8-3331] design instructionMemory has unconnected port instAddress[14]
+WARNING: [Synth 8-3331] design instructionMemory has unconnected port instAddress[13]
+WARNING: [Synth 8-3331] design instructionMemory has unconnected port instAddress[12]
+WARNING: [Synth 8-3331] design instructionMemory has unconnected port instAddress[11]
+WARNING: [Synth 8-3331] design instructionMemory has unconnected port instAddress[10]
+WARNING: [Synth 8-3331] design BranchControl has unconnected port funct3[1]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:06 . Memory (MB): peak = 2084.809 ; gain = 0.000
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 2084.809 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 2084.809 ; gain = 0.000
+---------------------------------------------------------------------------------
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/constrs_1/imports/constraints/Basys3.xdc]
+Finished Parsing XDC File [C:/Users/hussa/OneDrive - Habib University/Third Semester/CA/Course_project/Course_project/Course_project.srcs/constrs_1/imports/constraints/Basys3.xdc]
+Completed Processing XDC Constraints
+
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+RTL Elaboration Complete:  : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 2193.562 ; gain = 108.754
+35 Infos, 45 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 2193.562 ; gain = 108.754
+write_schematic -format pdf -orientation portrait C:/Users/hussa/Downloads/schematic.PNG.pdf
+C:/Users/hussa/Downloads/schematic.PNG.pdf
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+current_sim simulation_2
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+close_sim: Time (s): cpu = 00:00:03 ; elapsed = 00:00:06 . Memory (MB): peak = 2193.562 ; gain = 0.000
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+exit
+INFO: [Common 17-206] Exiting Vivado at Wed Dec  2 21:44:24 2026...

@@ -1,0 +1,22 @@
+Vivado Simulator 2018.2
+Time resolution is 1 ps
+PASS  PC = 00000000
+PASS  PC = 00000004
+PASS  PC = 00000008
+PASS  PC = 0000000c
+PASS  PC = 0000001c
+PASS  PC = 00000014
+PASS  PC = 00000018
+PASS  addi -1   (I) : imm = ffffffff (-1)
+PASS  addi 5    (I) : imm = 00000005 (5)
+PASS  lw 8(x2)  (I) : imm = 00000008 (8)
+PASS  sw -4(x2) (S) : imm = fffffffc (-4)
+PASS  sw 20(x2) (S) : imm = 00000014 (20)
+PASS  beq +16   (B) : imm = 00000008 (8)
+PASS  beq -8    (B) : imm = fffffffc (-4)
+PASS  jal +2048 (J) : imm = 00000400 (1024)
+PASS  jal -12   (J) : imm = fffffffa (-6)
+PASS  add       (R) : imm = 00000000 (0)
+PASS  PC = 00000000
+==== ALL TESTS PASSED ====
+$finish called at time : 120 ns : File "C:/Users/hussa/lab_11/lab_11.srcs/sim_1/imports/sim/PC_Update_tb.v" Line 81

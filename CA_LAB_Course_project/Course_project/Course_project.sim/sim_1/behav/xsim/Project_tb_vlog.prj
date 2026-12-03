@@ -1,0 +1,23 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../Course_project.srcs/sources_1/imports/src/ALU.v" \
+"../../../../Course_project.srcs/sources_1/imports/src/ALUControl.v" \
+"../../../../Course_project.srcs/sources_1/imports/src/BranchControl.v" \
+"../../../../Course_project.srcs/sources_1/imports/src/DataMemory.v" \
+"../../../../Course_project.srcs/sources_1/imports/src/MainControl.v" \
+"../../../../Course_project.srcs/sources_1/imports/src/ProgramCounter.v" \
+"../../../../Course_project.srcs/sources_1/imports/src/RegisterFile.v" \
+"../../../../Course_project.srcs/sources_1/imports/src/TopLevelProcessor.v" \
+"../../../../Course_project.srcs/sources_1/imports/src/addressDecoderTop.v" \
+"../../../../Course_project.srcs/sources_1/imports/src/branchAdder.v" \
+"../../../../Course_project.srcs/sources_1/imports/src/immGen.v" \
+"../../../../Course_project.srcs/sources_1/imports/src/instructionMemory.v" \
+"../../../../Course_project.srcs/sources_1/imports/src/mux2.v" \
+"../../../../Course_project.srcs/sources_1/imports/src/pcAdder.v" \
+"../../../../Course_project.srcs/sim_1/imports/sim/Project_tb.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

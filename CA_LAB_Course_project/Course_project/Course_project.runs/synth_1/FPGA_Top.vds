@@ -1,0 +1,642 @@
+#-----------------------------------------------------------
+# Vivado v2018.2 (64-bit)
+# SW Build 2258646 on Thu Jun 14 20:03:12 MDT 2018
+# IP Build 2256618 on Thu Jun 14 22:10:49 MDT 2018
+# Start of session at: Wed Dec  2 13:05:16 2026
+# Process ID: 40316
+# Current directory: C:/Users/hussa/Assignment3_Pipelined_RISCV/Course_project/Course_project.runs/synth_1
+# Command line: vivado.exe -log FPGA_Top.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source FPGA_Top.tcl
+# Log file: C:/Users/hussa/Assignment3_Pipelined_RISCV/Course_project/Course_project.runs/synth_1/FPGA_Top.vds
+# Journal file: C:/Users/hussa/Assignment3_Pipelined_RISCV/Course_project/Course_project.runs/synth_1\vivado.jou
+#-----------------------------------------------------------
+source FPGA_Top.tcl -notrace
+Command: synth_design -top FPGA_Top -part xc7a35tcpg236-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: Launching helper process for spawning children vivado processes
+INFO: Helper process launched with PID 1344 
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 410.578 ; gain = 98.367
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'FPGA_Top' [C:/Users/hussa/Assignment3_Pipelined_RISCV/Course_project/Course_project.srcs/sources_1/imports/src/FPGA_Top.v:3]
+	Parameter CLK_DIV bound to: 50 - type: integer 
+	Parameter MEM_FILE bound to: task2a.mem - type: string 
+INFO: [Synth 8-6157] synthesizing module 'TopLevelProcessor' [C:/Users/hussa/Assignment3_Pipelined_RISCV/Course_project/Course_project.srcs/sources_1/imports/src/TopLevelProcessor.v:4]
+	Parameter MEM_FILE bound to: task2a.mem - type: string 
+INFO: [Synth 8-6157] synthesizing module 'BranchControl' [C:/Users/hussa/Assignment3_Pipelined_RISCV/Course_project/Course_project.srcs/sources_1/imports/src/BranchControl.v:7]
+INFO: [Synth 8-6155] done synthesizing module 'BranchControl' (1#1) [C:/Users/hussa/Assignment3_Pipelined_RISCV/Course_project/Course_project.srcs/sources_1/imports/src/BranchControl.v:7]
+INFO: [Synth 8-6157] synthesizing module 'ProgramCounter' [C:/Users/hussa/Assignment3_Pipelined_RISCV/Course_project/Course_project.srcs/sources_1/imports/src/ProgramCounter.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'ProgramCounter' (2#1) [C:/Users/hussa/Assignment3_Pipelined_RISCV/Course_project/Course_project.srcs/sources_1/imports/src/ProgramCounter.v:2]
+INFO: [Synth 8-6157] synthesizing module 'pcAdder' [C:/Users/hussa/Assignment3_Pipelined_RISCV/Course_project/Course_project.srcs/sources_1/imports/src/pcAdder.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'pcAdder' (3#1) [C:/Users/hussa/Assignment3_Pipelined_RISCV/Course_project/Course_project.srcs/sources_1/imports/src/pcAdder.v:2]
+INFO: [Synth 8-6157] synthesizing module 'instructionMemory' [C:/Users/hussa/Assignment3_Pipelined_RISCV/Course_project/Course_project.srcs/sources_1/imports/src/instructionMemory.v:3]
+	Parameter OPERAND_LENGTH bound to: 31 - type: integer 
+	Parameter MEM_FILE bound to: task2a.mem - type: string 
+INFO: [Synth 8-3876] $readmem data file 'task2a.mem' is read successfully [C:/Users/hussa/Assignment3_Pipelined_RISCV/Course_project/Course_project.srcs/sources_1/imports/src/instructionMemory.v:16]
+INFO: [Synth 8-6155] done synthesizing module 'instructionMemory' (4#1) [C:/Users/hussa/Assignment3_Pipelined_RISCV/Course_project/Course_project.srcs/sources_1/imports/src/instructionMemory.v:3]
+INFO: [Synth 8-6157] synthesizing module 'MainControl' [C:/Users/hussa/Assignment3_Pipelined_RISCV/Course_project/Course_project.srcs/sources_1/imports/src/MainControl.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'MainControl' (5#1) [C:/Users/hussa/Assignment3_Pipelined_RISCV/Course_project/Course_project.srcs/sources_1/imports/src/MainControl.v:2]
+INFO: [Synth 8-6157] synthesizing module 'RegisterFile' [C:/Users/hussa/Assignment3_Pipelined_RISCV/Course_project/Course_project.srcs/sources_1/imports/src/RegisterFile.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'RegisterFile' (6#1) [C:/Users/hussa/Assignment3_Pipelined_RISCV/Course_project/Course_project.srcs/sources_1/imports/src/RegisterFile.v:4]
+INFO: [Synth 8-6157] synthesizing module 'immGen' [C:/Users/hussa/Assignment3_Pipelined_RISCV/Course_project/Course_project.srcs/sources_1/imports/src/immGen.v:7]
+INFO: [Synth 8-6155] done synthesizing module 'immGen' (7#1) [C:/Users/hussa/Assignment3_Pipelined_RISCV/Course_project/Course_project.srcs/sources_1/imports/src/immGen.v:7]
+INFO: [Synth 8-6157] synthesizing module 'mux2' [C:/Users/hussa/Assignment3_Pipelined_RISCV/Course_project/Course_project.srcs/sources_1/imports/src/mux2.v:2]
+	Parameter WIDTH bound to: 32 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'mux2' (8#1) [C:/Users/hussa/Assignment3_Pipelined_RISCV/Course_project/Course_project.srcs/sources_1/imports/src/mux2.v:2]
+INFO: [Synth 8-6157] synthesizing module 'ALUControl' [C:/Users/hussa/Assignment3_Pipelined_RISCV/Course_project/Course_project.srcs/sources_1/imports/src/ALUControl.v:2]
+INFO: [Synth 8-226] default block is never used [C:/Users/hussa/Assignment3_Pipelined_RISCV/Course_project/Course_project.srcs/sources_1/imports/src/ALUControl.v:9]
+INFO: [Synth 8-6155] done synthesizing module 'ALUControl' (9#1) [C:/Users/hussa/Assignment3_Pipelined_RISCV/Course_project/Course_project.srcs/sources_1/imports/src/ALUControl.v:2]
+INFO: [Synth 8-6157] synthesizing module 'ALU' [C:/Users/hussa/Assignment3_Pipelined_RISCV/Course_project/Course_project.srcs/sources_1/imports/src/ALU.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'ALU' (10#1) [C:/Users/hussa/Assignment3_Pipelined_RISCV/Course_project/Course_project.srcs/sources_1/imports/src/ALU.v:2]
+INFO: [Synth 8-6157] synthesizing module 'branchAdder' [C:/Users/hussa/Assignment3_Pipelined_RISCV/Course_project/Course_project.srcs/sources_1/imports/src/branchAdder.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'branchAdder' (11#1) [C:/Users/hussa/Assignment3_Pipelined_RISCV/Course_project/Course_project.srcs/sources_1/imports/src/branchAdder.v:3]
+INFO: [Synth 8-6157] synthesizing module 'addressDecoderTop' [C:/Users/hussa/Assignment3_Pipelined_RISCV/Course_project/Course_project.srcs/sources_1/imports/src/addressDecoderTop.v:6]
+INFO: [Synth 8-6157] synthesizing module 'DataMemory' [C:/Users/hussa/Assignment3_Pipelined_RISCV/Course_project/Course_project.srcs/sources_1/imports/src/DataMemory.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'DataMemory' (12#1) [C:/Users/hussa/Assignment3_Pipelined_RISCV/Course_project/Course_project.srcs/sources_1/imports/src/DataMemory.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'addressDecoderTop' (13#1) [C:/Users/hussa/Assignment3_Pipelined_RISCV/Course_project/Course_project.srcs/sources_1/imports/src/addressDecoderTop.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'TopLevelProcessor' (14#1) [C:/Users/hussa/Assignment3_Pipelined_RISCV/Course_project/Course_project.srcs/sources_1/imports/src/TopLevelProcessor.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'FPGA_Top' (15#1) [C:/Users/hussa/Assignment3_Pipelined_RISCV/Course_project/Course_project.srcs/sources_1/imports/src/FPGA_Top.v:3]
+WARNING: [Synth 8-3331] design addressDecoderTop has unconnected port address[31]
+WARNING: [Synth 8-3331] design addressDecoderTop has unconnected port address[30]
+WARNING: [Synth 8-3331] design addressDecoderTop has unconnected port address[29]
+WARNING: [Synth 8-3331] design addressDecoderTop has unconnected port address[28]
+WARNING: [Synth 8-3331] design addressDecoderTop has unconnected port address[27]
+WARNING: [Synth 8-3331] design addressDecoderTop has unconnected port address[26]
+WARNING: [Synth 8-3331] design addressDecoderTop has unconnected port address[25]
+WARNING: [Synth 8-3331] design addressDecoderTop has unconnected port address[24]
+WARNING: [Synth 8-3331] design addressDecoderTop has unconnected port address[23]
+WARNING: [Synth 8-3331] design addressDecoderTop has unconnected port address[22]
+WARNING: [Synth 8-3331] design addressDecoderTop has unconnected port address[21]
+WARNING: [Synth 8-3331] design addressDecoderTop has unconnected port address[20]
+WARNING: [Synth 8-3331] design addressDecoderTop has unconnected port address[19]
+WARNING: [Synth 8-3331] design addressDecoderTop has unconnected port address[18]
+WARNING: [Synth 8-3331] design addressDecoderTop has unconnected port address[17]
+WARNING: [Synth 8-3331] design addressDecoderTop has unconnected port address[16]
+WARNING: [Synth 8-3331] design addressDecoderTop has unconnected port address[15]
+WARNING: [Synth 8-3331] design addressDecoderTop has unconnected port address[14]
+WARNING: [Synth 8-3331] design addressDecoderTop has unconnected port address[13]
+WARNING: [Synth 8-3331] design addressDecoderTop has unconnected port address[12]
+WARNING: [Synth 8-3331] design addressDecoderTop has unconnected port address[11]
+WARNING: [Synth 8-3331] design addressDecoderTop has unconnected port address[10]
+WARNING: [Synth 8-3331] design instructionMemory has unconnected port instAddress[31]
+WARNING: [Synth 8-3331] design instructionMemory has unconnected port instAddress[30]
+WARNING: [Synth 8-3331] design instructionMemory has unconnected port instAddress[29]
+WARNING: [Synth 8-3331] design instructionMemory has unconnected port instAddress[28]
+WARNING: [Synth 8-3331] design instructionMemory has unconnected port instAddress[27]
+WARNING: [Synth 8-3331] design instructionMemory has unconnected port instAddress[26]
+WARNING: [Synth 8-3331] design instructionMemory has unconnected port instAddress[25]
+WARNING: [Synth 8-3331] design instructionMemory has unconnected port instAddress[24]
+WARNING: [Synth 8-3331] design instructionMemory has unconnected port instAddress[23]
+WARNING: [Synth 8-3331] design instructionMemory has unconnected port instAddress[22]
+WARNING: [Synth 8-3331] design instructionMemory has unconnected port instAddress[21]
+WARNING: [Synth 8-3331] design instructionMemory has unconnected port instAddress[20]
+WARNING: [Synth 8-3331] design instructionMemory has unconnected port instAddress[19]
+WARNING: [Synth 8-3331] design instructionMemory has unconnected port instAddress[18]
+WARNING: [Synth 8-3331] design instructionMemory has unconnected port instAddress[17]
+WARNING: [Synth 8-3331] design instructionMemory has unconnected port instAddress[16]
+WARNING: [Synth 8-3331] design instructionMemory has unconnected port instAddress[15]
+WARNING: [Synth 8-3331] design instructionMemory has unconnected port instAddress[14]
+WARNING: [Synth 8-3331] design instructionMemory has unconnected port instAddress[13]
+WARNING: [Synth 8-3331] design instructionMemory has unconnected port instAddress[12]
+WARNING: [Synth 8-3331] design instructionMemory has unconnected port instAddress[11]
+WARNING: [Synth 8-3331] design instructionMemory has unconnected port instAddress[10]
+WARNING: [Synth 8-3331] design BranchControl has unconnected port funct3[1]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 465.867 ; gain = 153.656
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 465.867 ; gain = 153.656
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 465.867 ; gain = 153.656
+---------------------------------------------------------------------------------
+INFO: [Device 21-403] Loading part xc7a35tcpg236-1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [C:/Users/hussa/Assignment3_Pipelined_RISCV/Course_project/Course_project.srcs/constrs_1/imports/constraints/Basys3.xdc]
+Finished Parsing XDC File [C:/Users/hussa/Assignment3_Pipelined_RISCV/Course_project/Course_project.srcs/constrs_1/imports/constraints/Basys3.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/Users/hussa/Assignment3_Pipelined_RISCV/Course_project/Course_project.srcs/constrs_1/imports/constraints/Basys3.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/FPGA_Top_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/FPGA_Top_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 809.711 ; gain = 0.000
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:18 ; elapsed = 00:00:22 . Memory (MB): peak = 809.711 ; gain = 497.500
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a35tcpg236-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:18 ; elapsed = 00:00:22 . Memory (MB): peak = 809.711 ; gain = 497.500
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:18 ; elapsed = 00:00:22 . Memory (MB): peak = 809.711 ; gain = 497.500
+---------------------------------------------------------------------------------
+INFO: [Synth 8-5587] ROM size for "RegWrite" is below threshold of ROM address width. It will be mapped to LUTs
+INFO: [Synth 8-5587] ROM size for "ALUSrc" is below threshold of ROM address width. It will be mapped to LUTs
+INFO: [Synth 8-5546] ROM "MemRead" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "MemWrite" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "Branch" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "Jump" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "JumpReg" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ALUOp" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regs_reg[31]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regs_reg[30]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regs_reg[29]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regs_reg[28]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regs_reg[27]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regs_reg[26]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regs_reg[25]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regs_reg[24]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regs_reg[23]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regs_reg[22]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regs_reg[21]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regs_reg[20]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regs_reg[19]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regs_reg[18]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regs_reg[17]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regs_reg[16]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regs_reg[15]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regs_reg[14]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regs_reg[13]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regs_reg[12]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regs_reg[11]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regs_reg[10]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regs_reg[9]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regs_reg[8]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regs_reg[7]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regs_reg[6]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regs_reg[5]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regs_reg[4]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regs_reg[3]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regs_reg[2]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regs_reg[1]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regs_reg[0]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "clk_proc" won't be mapped to RAM because it is too sparse
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:19 ; elapsed = 00:00:23 . Memory (MB): peak = 809.711 ; gain = 497.500
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     32 Bit       Adders := 3     
+	   3 Input     32 Bit       Adders := 1     
+	   2 Input     16 Bit       Adders := 1     
+	   2 Input     10 Bit       Adders := 3     
++---XORs : 
+	   2 Input     32 Bit         XORs := 1     
+	   3 Input      1 Bit         XORs := 1     
++---Registers : 
+	               32 Bit    Registers := 33    
+	               16 Bit    Registers := 2     
+	                2 Bit    Registers := 2     
+	                1 Bit    Registers := 1     
++---RAMs : 
+	               4K Bit         RAMs := 1     
++---Muxes : 
+	  33 Input     32 Bit        Muxes := 2     
+	   6 Input     32 Bit        Muxes := 1     
+	   2 Input     32 Bit        Muxes := 11    
+	   7 Input     32 Bit        Muxes := 1     
+	   2 Input     16 Bit        Muxes := 4     
+	   4 Input      8 Bit        Muxes := 1     
+	   4 Input      4 Bit        Muxes := 1     
+	   7 Input      4 Bit        Muxes := 1     
+	   6 Input      3 Bit        Muxes := 1     
+	   2 Input      3 Bit        Muxes := 1     
+	   9 Input      2 Bit        Muxes := 1     
+	   9 Input      1 Bit        Muxes := 7     
+	   2 Input      1 Bit        Muxes := 33    
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Hierarchical Component Statistics 
+---------------------------------------------------------------------------------
+Hierarchical RTL Component report 
+Module FPGA_Top 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     16 Bit       Adders := 1     
++---Registers : 
+	               16 Bit    Registers := 1     
+	                2 Bit    Registers := 2     
+	                1 Bit    Registers := 1     
++---Muxes : 
+	   2 Input     16 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 1     
+Module BranchControl 
+Detailed RTL Component Info : 
++---XORs : 
+	   3 Input      1 Bit         XORs := 1     
+Module ProgramCounter 
+Detailed RTL Component Info : 
++---Registers : 
+	               32 Bit    Registers := 1     
+Module pcAdder 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     32 Bit       Adders := 1     
+Module instructionMemory 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     10 Bit       Adders := 3     
+Module MainControl 
+Detailed RTL Component Info : 
++---Muxes : 
+	   9 Input      2 Bit        Muxes := 1     
+	   9 Input      1 Bit        Muxes := 7     
+Module RegisterFile 
+Detailed RTL Component Info : 
++---Registers : 
+	               32 Bit    Registers := 32    
++---Muxes : 
+	  33 Input     32 Bit        Muxes := 2     
+	   2 Input      1 Bit        Muxes := 32    
+Module immGen 
+Detailed RTL Component Info : 
++---Muxes : 
+	   6 Input     32 Bit        Muxes := 1     
+	   6 Input      3 Bit        Muxes := 1     
+Module mux2 
+Detailed RTL Component Info : 
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 1     
+Module ALUControl 
+Detailed RTL Component Info : 
++---Muxes : 
+	   4 Input      4 Bit        Muxes := 1     
+	   7 Input      4 Bit        Muxes := 1     
+	   2 Input      3 Bit        Muxes := 1     
+Module ALU 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     32 Bit       Adders := 1     
+	   3 Input     32 Bit       Adders := 1     
++---XORs : 
+	   2 Input     32 Bit         XORs := 1     
+Module branchAdder 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     32 Bit       Adders := 1     
+Module DataMemory 
+Detailed RTL Component Info : 
++---RAMs : 
+	               4K Bit         RAMs := 1     
++---Muxes : 
+	   7 Input     32 Bit        Muxes := 1     
+	   2 Input     32 Bit        Muxes := 5     
+	   2 Input     16 Bit        Muxes := 1     
+	   4 Input      8 Bit        Muxes := 1     
+Module addressDecoderTop 
+Detailed RTL Component Info : 
++---Registers : 
+	               16 Bit    Registers := 1     
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 1     
+	   2 Input     16 Bit        Muxes := 2     
+---------------------------------------------------------------------------------
+Finished RTL Hierarchical Component Statistics
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 90 (col length:60)
+BRAMs: 100 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+Warning: Parallel synthesis criteria is not met 
+INFO: [Synth 8-5587] ROM size for "uCTRL/RegWrite" is below threshold of ROM address width. It will be mapped to LUTs
+INFO: [Synth 8-5587] ROM size for "uCTRL/ALUSrc" is below threshold of ROM address width. It will be mapped to LUTs
+INFO: [Synth 8-5546] ROM "uCTRL/MemRead" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "uCTRL/MemWrite" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "uCTRL/Branch" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "uCTRL/Jump" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "uCTRL/JumpReg" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "uCTRL/ALUOp" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "clk_proc" won't be mapped to RAM because it is too sparse
+WARNING: [Synth 8-3331] design addressDecoderTop has unconnected port address[31]
+WARNING: [Synth 8-3331] design addressDecoderTop has unconnected port address[30]
+WARNING: [Synth 8-3331] design addressDecoderTop has unconnected port address[29]
+WARNING: [Synth 8-3331] design addressDecoderTop has unconnected port address[28]
+WARNING: [Synth 8-3331] design addressDecoderTop has unconnected port address[27]
+WARNING: [Synth 8-3331] design addressDecoderTop has unconnected port address[26]
+WARNING: [Synth 8-3331] design addressDecoderTop has unconnected port address[25]
+WARNING: [Synth 8-3331] design addressDecoderTop has unconnected port address[24]
+WARNING: [Synth 8-3331] design addressDecoderTop has unconnected port address[23]
+WARNING: [Synth 8-3331] design addressDecoderTop has unconnected port address[22]
+WARNING: [Synth 8-3331] design addressDecoderTop has unconnected port address[21]
+WARNING: [Synth 8-3331] design addressDecoderTop has unconnected port address[20]
+WARNING: [Synth 8-3331] design addressDecoderTop has unconnected port address[19]
+WARNING: [Synth 8-3331] design addressDecoderTop has unconnected port address[18]
+WARNING: [Synth 8-3331] design addressDecoderTop has unconnected port address[17]
+WARNING: [Synth 8-3331] design addressDecoderTop has unconnected port address[16]
+WARNING: [Synth 8-3331] design addressDecoderTop has unconnected port address[15]
+WARNING: [Synth 8-3331] design addressDecoderTop has unconnected port address[14]
+WARNING: [Synth 8-3331] design addressDecoderTop has unconnected port address[13]
+WARNING: [Synth 8-3331] design addressDecoderTop has unconnected port address[12]
+WARNING: [Synth 8-3331] design addressDecoderTop has unconnected port address[11]
+WARNING: [Synth 8-3331] design addressDecoderTop has unconnected port address[10]
+WARNING: [Synth 8-3331] design branchAdder has unconnected port imm[31]
+WARNING: [Synth 8-3331] design instructionMemory has unconnected port instAddress[31]
+WARNING: [Synth 8-3331] design instructionMemory has unconnected port instAddress[30]
+WARNING: [Synth 8-3331] design instructionMemory has unconnected port instAddress[29]
+WARNING: [Synth 8-3331] design instructionMemory has unconnected port instAddress[28]
+WARNING: [Synth 8-3331] design instructionMemory has unconnected port instAddress[27]
+WARNING: [Synth 8-3331] design instructionMemory has unconnected port instAddress[26]
+WARNING: [Synth 8-3331] design instructionMemory has unconnected port instAddress[25]
+WARNING: [Synth 8-3331] design instructionMemory has unconnected port instAddress[24]
+WARNING: [Synth 8-3331] design instructionMemory has unconnected port instAddress[23]
+WARNING: [Synth 8-3331] design instructionMemory has unconnected port instAddress[22]
+WARNING: [Synth 8-3331] design instructionMemory has unconnected port instAddress[21]
+WARNING: [Synth 8-3331] design instructionMemory has unconnected port instAddress[20]
+WARNING: [Synth 8-3331] design instructionMemory has unconnected port instAddress[19]
+WARNING: [Synth 8-3331] design instructionMemory has unconnected port instAddress[18]
+WARNING: [Synth 8-3331] design instructionMemory has unconnected port instAddress[17]
+WARNING: [Synth 8-3331] design instructionMemory has unconnected port instAddress[16]
+WARNING: [Synth 8-3331] design instructionMemory has unconnected port instAddress[15]
+WARNING: [Synth 8-3331] design instructionMemory has unconnected port instAddress[14]
+WARNING: [Synth 8-3331] design instructionMemory has unconnected port instAddress[13]
+WARNING: [Synth 8-3331] design instructionMemory has unconnected port instAddress[12]
+WARNING: [Synth 8-3331] design instructionMemory has unconnected port instAddress[11]
+WARNING: [Synth 8-3331] design instructionMemory has unconnected port instAddress[10]
+WARNING: [Synth 8-3332] Sequential element (uCPU/uRF/regs_reg[0][31]) is unused and will be removed from module FPGA_Top.
+WARNING: [Synth 8-3332] Sequential element (uCPU/uRF/regs_reg[0][30]) is unused and will be removed from module FPGA_Top.
+WARNING: [Synth 8-3332] Sequential element (uCPU/uRF/regs_reg[0][29]) is unused and will be removed from module FPGA_Top.
+WARNING: [Synth 8-3332] Sequential element (uCPU/uRF/regs_reg[0][28]) is unused and will be removed from module FPGA_Top.
+WARNING: [Synth 8-3332] Sequential element (uCPU/uRF/regs_reg[0][27]) is unused and will be removed from module FPGA_Top.
+WARNING: [Synth 8-3332] Sequential element (uCPU/uRF/regs_reg[0][26]) is unused and will be removed from module FPGA_Top.
+WARNING: [Synth 8-3332] Sequential element (uCPU/uRF/regs_reg[0][25]) is unused and will be removed from module FPGA_Top.
+WARNING: [Synth 8-3332] Sequential element (uCPU/uRF/regs_reg[0][24]) is unused and will be removed from module FPGA_Top.
+WARNING: [Synth 8-3332] Sequential element (uCPU/uRF/regs_reg[0][23]) is unused and will be removed from module FPGA_Top.
+WARNING: [Synth 8-3332] Sequential element (uCPU/uRF/regs_reg[0][22]) is unused and will be removed from module FPGA_Top.
+WARNING: [Synth 8-3332] Sequential element (uCPU/uRF/regs_reg[0][21]) is unused and will be removed from module FPGA_Top.
+WARNING: [Synth 8-3332] Sequential element (uCPU/uRF/regs_reg[0][20]) is unused and will be removed from module FPGA_Top.
+WARNING: [Synth 8-3332] Sequential element (uCPU/uRF/regs_reg[0][19]) is unused and will be removed from module FPGA_Top.
+WARNING: [Synth 8-3332] Sequential element (uCPU/uRF/regs_reg[0][18]) is unused and will be removed from module FPGA_Top.
+WARNING: [Synth 8-3332] Sequential element (uCPU/uRF/regs_reg[0][17]) is unused and will be removed from module FPGA_Top.
+WARNING: [Synth 8-3332] Sequential element (uCPU/uRF/regs_reg[0][16]) is unused and will be removed from module FPGA_Top.
+WARNING: [Synth 8-3332] Sequential element (uCPU/uRF/regs_reg[0][15]) is unused and will be removed from module FPGA_Top.
+WARNING: [Synth 8-3332] Sequential element (uCPU/uRF/regs_reg[0][14]) is unused and will be removed from module FPGA_Top.
+WARNING: [Synth 8-3332] Sequential element (uCPU/uRF/regs_reg[0][13]) is unused and will be removed from module FPGA_Top.
+WARNING: [Synth 8-3332] Sequential element (uCPU/uRF/regs_reg[0][12]) is unused and will be removed from module FPGA_Top.
+WARNING: [Synth 8-3332] Sequential element (uCPU/uRF/regs_reg[0][11]) is unused and will be removed from module FPGA_Top.
+WARNING: [Synth 8-3332] Sequential element (uCPU/uRF/regs_reg[0][10]) is unused and will be removed from module FPGA_Top.
+WARNING: [Synth 8-3332] Sequential element (uCPU/uRF/regs_reg[0][9]) is unused and will be removed from module FPGA_Top.
+WARNING: [Synth 8-3332] Sequential element (uCPU/uRF/regs_reg[0][8]) is unused and will be removed from module FPGA_Top.
+WARNING: [Synth 8-3332] Sequential element (uCPU/uRF/regs_reg[0][7]) is unused and will be removed from module FPGA_Top.
+WARNING: [Synth 8-3332] Sequential element (uCPU/uRF/regs_reg[0][6]) is unused and will be removed from module FPGA_Top.
+WARNING: [Synth 8-3332] Sequential element (uCPU/uRF/regs_reg[0][5]) is unused and will be removed from module FPGA_Top.
+WARNING: [Synth 8-3332] Sequential element (uCPU/uRF/regs_reg[0][4]) is unused and will be removed from module FPGA_Top.
+WARNING: [Synth 8-3332] Sequential element (uCPU/uRF/regs_reg[0][3]) is unused and will be removed from module FPGA_Top.
+WARNING: [Synth 8-3332] Sequential element (uCPU/uRF/regs_reg[0][2]) is unused and will be removed from module FPGA_Top.
+WARNING: [Synth 8-3332] Sequential element (uCPU/uRF/regs_reg[0][1]) is unused and will be removed from module FPGA_Top.
+WARNING: [Synth 8-3332] Sequential element (uCPU/uRF/regs_reg[0][0]) is unused and will be removed from module FPGA_Top.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:03:13 ; elapsed = 00:03:23 . Memory (MB): peak = 809.711 ; gain = 497.500
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+
+ROM:
++------------------+------------+---------------+----------------+
+|Module Name       | RTL Object | Depth x Width | Implemented As | 
++------------------+------------+---------------+----------------+
+|instructionMemory | p_0_out    | 1024x8        | LUT            | 
+|instructionMemory | p_0_out    | 1024x8        | LUT            | 
+|instructionMemory | p_0_out    | 1024x8        | LUT            | 
+|instructionMemory | p_0_out    | 1024x8        | LUT            | 
+|instructionMemory | p_0_out    | 1024x8        | LUT            | 
+|instructionMemory | p_0_out    | 1024x8        | LUT            | 
+|instructionMemory | p_0_out    | 1024x8        | LUT            | 
+|instructionMemory | p_0_out    | 1024x8        | LUT            | 
++------------------+------------+---------------+----------------+
+
+
+Distributed RAM: Preliminary Mapping  Report (see note below)
++------------+------------------------+-----------+----------------------+------------------+
+|Module Name | RTL Object             | Inference | Size (Depth x Width) | Primitives       | 
++------------+------------------------+-----------+----------------------+------------------+
+|FPGA_Top    | uCPU/uMEM/dmem/mem_reg | Implied   | 128 x 32             | RAM128X1S x 32   | 
++------------+------------------------+-----------+----------------------+------------------+
+
+Note: The table above is a preliminary report that shows the Distributed RAMs at the current stage of the synthesis flow. Some Distributed RAMs may be reimplemented as non Distributed RAM primitives later in the synthesis flow. Multiple instantiated RAMs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:03:27 ; elapsed = 00:03:39 . Memory (MB): peak = 809.711 ; gain = 497.500
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:03:49 ; elapsed = 00:04:02 . Memory (MB): peak = 822.586 ; gain = 510.375
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+
+Distributed RAM: Final Mapping  Report
++------------+------------------------+-----------+----------------------+------------------+
+|Module Name | RTL Object             | Inference | Size (Depth x Width) | Primitives       | 
++------------+------------------------+-----------+----------------------+------------------+
+|FPGA_Top    | uCPU/uMEM/dmem/mem_reg | Implied   | 128 x 32             | RAM128X1S x 32   | 
++------------+------------------------+-----------+----------------------+------------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:04:00 ; elapsed = 00:04:14 . Memory (MB): peak = 863.102 ; gain = 550.891
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:04:02 ; elapsed = 00:04:16 . Memory (MB): peak = 863.102 ; gain = 550.891
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:04:02 ; elapsed = 00:04:16 . Memory (MB): peak = 863.102 ; gain = 550.891
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:04:02 ; elapsed = 00:04:16 . Memory (MB): peak = 863.102 ; gain = 550.891
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:04:02 ; elapsed = 00:04:16 . Memory (MB): peak = 863.102 ; gain = 550.891
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:04:03 ; elapsed = 00:04:17 . Memory (MB): peak = 863.102 ; gain = 550.891
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:04:03 ; elapsed = 00:04:17 . Memory (MB): peak = 863.102 ; gain = 550.891
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+----------+------+
+|      |Cell      |Count |
++------+----------+------+
+|1     |BUFG      |     2|
+|2     |CARRY4    |    40|
+|3     |LUT1      |    18|
+|4     |LUT2      |   124|
+|5     |LUT3      |    67|
+|6     |LUT4      |    88|
+|7     |LUT5      |   378|
+|8     |LUT6      |  1065|
+|9     |MUXF7     |   358|
+|10    |MUXF8     |     8|
+|11    |RAM128X1S |    32|
+|12    |FDCE      |  1039|
+|13    |FDPE      |     1|
+|14    |FDRE      |    29|
+|15    |IBUF      |    19|
+|16    |OBUF      |    16|
++------+----------+------+
+
+Report Instance Areas: 
++------+-----------+------------------+------+
+|      |Instance   |Module            |Cells |
++------+-----------+------------------+------+
+|1     |top        |                  |  3284|
+|2     |  uCPU     |TopLevelProcessor |  3207|
+|3     |    uALU   |ALU               |    28|
+|4     |    uBRADD |branchAdder       |     8|
+|5     |    uIMEM  |instructionMemory |   372|
+|6     |    uMEM   |addressDecoderTop |    57|
+|7     |      dmem |DataMemory        |    41|
+|8     |    uPC    |ProgramCounter    |   635|
+|9     |    uPC4   |pcAdder           |     8|
+|10    |    uRF    |RegisterFile      |  2099|
++------+-----------+------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:04:03 ; elapsed = 00:04:17 . Memory (MB): peak = 863.102 ; gain = 550.891
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 77 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:03:48 ; elapsed = 00:04:04 . Memory (MB): peak = 863.102 ; gain = 207.047
+Synthesis Optimization Complete : Time (s): cpu = 00:04:03 ; elapsed = 00:04:17 . Memory (MB): peak = 863.102 ; gain = 550.891
+INFO: [Project 1-571] Translating synthesized netlist
+INFO: [Netlist 29-17] Analyzing 457 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 32 instances were transformed.
+  RAM128X1S => RAM128X1S (MUXF7, RAMS64E, RAMS64E): 32 instances
+
+INFO: [Common 17-83] Releasing license: Synthesis
+94 Infos, 122 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:04:05 ; elapsed = 00:04:21 . Memory (MB): peak = 863.102 ; gain = 563.711
+WARNING: [Constraints 18-5210] No constraint will be written out.
+INFO: [Common 17-1381] The checkpoint 'C:/Users/hussa/Assignment3_Pipelined_RISCV/Course_project/Course_project.runs/synth_1/FPGA_Top.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file FPGA_Top_utilization_synth.rpt -pb FPGA_Top_utilization_synth.pb
+report_utilization: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.043 . Memory (MB): peak = 863.102 ; gain = 0.000
+INFO: [Common 17-206] Exiting Vivado at Wed Dec  2 13:09:48 2026...

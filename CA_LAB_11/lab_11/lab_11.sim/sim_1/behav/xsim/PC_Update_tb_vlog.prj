@@ -1,0 +1,14 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../lab_11.srcs/sources_1/imports/src/ProgramCounter.v" \
+"../../../../lab_11.srcs/sources_1/imports/src/branchAdder.v" \
+"../../../../lab_11.srcs/sources_1/imports/src/immGen.v" \
+"../../../../lab_11.srcs/sources_1/imports/src/mux2.v" \
+"../../../../lab_11.srcs/sources_1/imports/src/pcAdder.v" \
+"../../../../lab_11.srcs/sim_1/imports/sim/PC_Update_tb.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort
